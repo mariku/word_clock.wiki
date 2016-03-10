@@ -19,6 +19,13 @@
 
 ## Power supply
 
+## Clock
+
+### Realtime clock
+
+### DCF77
+[DCF77 module from Pollin](http://www.pollin.de/shop/dt/NTQ5OTgxOTk-/Bausaetze_Module/Module/DCF_Empfangsmodul_DCF1.html)
+
 # Mechanics
 
 ## Chassis
